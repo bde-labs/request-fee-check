@@ -1,0 +1,36 @@
+block 100 fee info: fee 1 wei at excess 0
+block 100 call info: call 1 input_len 56 value 1: added
+block 100 call info: call 2 input_len 56 value 1: added
+block 100 call info: call 3 input_len 56 value 1: added
+block 100 call info: call 4 input_len 56 value 1: added
+block 100 call info: call 5 input_len 56 value 1: added
+block 100 call info: call 6 input_len 56 value 1: added
+block 100 call info: call 7 input_len 56 value 1: added
+block 100 call info: call 8 input_len 56 value 1: added
+block 100 call info: call 9 input_len 56 value 1: added
+block 100 call info: call 10 input_len 56 value 1: added
+block 100 call info: call 11 input_len 56 value 1: added
+block 100 call info: call 12 input_len 56 value 1: added
+block 100 call info: call 13 input_len 56 value 1: added
+block 100 call info: call 14 input_len 56 value 1: added
+block 100 call info: call 15 input_len 56 value 1: added
+block 100 call info: call 16 input_len 56 value 1: added
+block 100 call info: call 17 input_len 56 value 1: added
+block 100 call info: call 18 input_len 56 value 1: added
+block 100 call info: call 19 input_len 56 value 1: added
+block 100 call info: call 20 input_len 56 value 1: added
+block 100 state info: excess 18 head 16 tail 20 (added 20, dequeued 16)
+block 100 backlog info: queue 4: drains in 1 block(s) at 16 per block if nothing is added
+block 101 fee info: fee 2 wei at excess 18
+block 101 call info: call 1 input_len 56 value 1: reverts (underpaid)
+block 101 underpaid info: call 1 paid 1 wei, below the fee of 2 wei: the call reverts
+block 101 call info: call 2 input_len 56 value 5: added
+block 101 overpaid info: call 2 paid 5 wei, fee 2 wei: 3 wei is not returned
+block 101 call info: call 3 input_len 0 value 0: fee read
+block 101 call info: call 4 input_len 0 value 1: reverts (read-value)
+block 101 call info: call 5 input_len 57 value 2: reverts (length)
+block 101 state info: excess 17 head 0 tail 0 (added 1, dequeued 5)
+block 102 fee info: fee 2 wei at excess 17
+block 102 state info: excess 15 head 0 tail 0 (added 0, dequeued 0)
+total: blocks=3 calls=25 error=0 info=34
+model: EIP-7002 and EIP-7251 text; fees in wei; not checked: transaction gas, system-address calls, block request order, EIP-7685 encoding
