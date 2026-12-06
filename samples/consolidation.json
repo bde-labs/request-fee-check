@@ -1,0 +1,8 @@
+{
+  "kind": "consolidation",
+  "start": {"excess": 646, "head": 352, "tail": 786},
+  "blocks": [
+    {"number": 26539536, "calls": [{"input_len": 96, "value": 1, "expect": "revert"}, {"input_len": 0, "value": 0, "expect": "ok"}], "stated": {"excess": 645, "head": 354, "tail": 786, "fee": 30035932146760765}},
+    {"number": 26539537, "calls": [], "stated": {"excess": 644, "head": 356, "tail": 786, "fee": 28319836044636169}}
+  ]
+}

@@ -1,0 +1,22 @@
+block 1 fee info: no fee: the inhibitor is set, so every call reverts
+block 1 call info: call 1 input_len 56 value 10: reverts (inhibitor)
+block 1 call-mismatch error: call 1 expected ok, model reverts (inhibitor)
+block 1 state info: excess 0 head 0 tail 0 (added 0, dequeued 0)
+block 2 fee info: fee 1 wei at excess 0
+block 2 call info: call 1 input_len 56 value 1: added
+block 2 call info: call 2 input_len 56 value 1: added
+block 2 call info: call 3 input_len 56 value 1: added
+block 2 call info: call 4 input_len 56 value 1: added
+block 2 call info: call 5 input_len 56 value 1: added
+block 2 state info: excess 3 head 0 tail 0 (added 5, dequeued 5)
+block 2 excess-mismatch error: stated excess 4, expected 3
+block 2 queue-mismatch error: stated tail 1, expected 0
+block 2 fee-mismatch error: stated fee 2, expected 1
+block 3 fee info: fee 1 wei at excess 3
+block 3 call info: call 1 input_len 55 value 1: reverts (length)
+block 3 call-mismatch error: call 1 expected ok, model reverts (length)
+block 3 call info: call 2 input_len 56 value 1: added
+block 3 call-mismatch error: call 2 expected revert, model gives ok (added)
+block 3 state info: excess 2 head 0 tail 0 (added 1, dequeued 1)
+total: blocks=3 calls=8 error=6 info=14
+model: EIP-7002 and EIP-7251 text; fees in wei; not checked: transaction gas, system-address calls, block request order, EIP-7685 encoding

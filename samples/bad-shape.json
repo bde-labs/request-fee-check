@@ -1,0 +1,8 @@
+{
+  "kind": "burn",
+  "start": {"excess": 0, "head": 3, "tail": 2},
+  "blocks": [
+    {"number": 5, "calls": [{"input_len": 56, "value": -1, "expect": "maybe"}]},
+    {"number": 7, "calls": []}
+  ]
+}

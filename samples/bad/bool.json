@@ -1,0 +1,1 @@
+{"kind": "withdrawal", "start": {"excess": 0, "head": 0, "tail": 0}, "blocks": [{"number": 1, "calls": [{"input_len": true, "value": 1}]}]}
