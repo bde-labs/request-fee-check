@@ -1,0 +1,11 @@
+block 26539536 fee info: fee 31855794784175935 wei at excess 646
+block 26539536 call info: call 1 input_len 96 value 1: reverts (underpaid)
+block 26539536 underpaid info: call 1 paid 1 wei, below the fee of 31855794784175935 wei: the call reverts
+block 26539536 call info: call 2 input_len 0 value 0: fee read
+block 26539536 state info: excess 645 head 354 tail 786 (added 0, dequeued 2)
+block 26539536 backlog info: queue 432: drains in 216 block(s) at 2 per block if nothing is added
+block 26539537 fee info: fee 30035932146760765 wei at excess 645
+block 26539537 state info: excess 644 head 356 tail 786 (added 0, dequeued 2)
+block 26539537 backlog info: queue 430: drains in 215 block(s) at 2 per block if nothing is added
+total: blocks=2 calls=2 error=0 info=9
+model: EIP-7002 and EIP-7251 text; fees in wei; not checked: transaction gas, system-address calls, block request order, EIP-7685 encoding
