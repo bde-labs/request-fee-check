@@ -1,0 +1,15 @@
+{
+  "kind": "withdrawal",
+  "start": {"excess": 0, "head": 0, "tail": 0},
+  "blocks": [
+    {"number": 100, "calls": [{"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}, {"input_len": 56, "value": 1}], "stated": {"excess": 18, "head": 16, "tail": 20, "fee": 2}},
+    {"number": 101, "calls": [
+      {"input_len": 56, "value": 1, "expect": "revert"},
+      {"input_len": 56, "value": 5, "expect": "ok"},
+      {"input_len": 0, "value": 0, "expect": "ok"},
+      {"input_len": 0, "value": 1, "expect": "revert"},
+      {"input_len": 57, "value": 2, "expect": "revert"}
+    ], "stated": {"excess": 17, "head": 0, "tail": 0, "fee": 2}},
+    {"number": 102, "calls": [], "stated": {"excess": 15, "fee": 2}}
+  ]
+}

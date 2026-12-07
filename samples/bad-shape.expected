@@ -1,0 +1,7 @@
+block start bad-shape error: kind "burn" is not withdrawal or consolidation
+block start bad-shape error: start head 3 is above tail 2
+block 5 bad-shape error: call 1 value -1 is out of range (0 to 2**256-1)
+block 5 bad-shape error: call 1 expect "maybe" is not ok or revert
+block 7 bad-shape error: number 7 does not follow block 5
+total: blocks=2 calls=1 error=5 info=0
+model: EIP-7002 and EIP-7251 text; fees in wei; not checked: transaction gas, system-address calls, block request order, EIP-7685 encoding
